@@ -1,0 +1,7 @@
+2026-08-25 08:15:00 [INFO] System booted successfully. User session started.
+2026-08-25 08:30:12 [WARNING] High CPU usage detected: 94% utilization on core 4.
+2026-08-25 09:05:45 [ERROR] Failed login attempt for user 'admin' from IP 192.168.1.50.
+2026-08-25 09:12:00 [INFO] Network connection re-established with gateway.
+2026-08-25 10:00:22 [ERROR] Disk space critical on drive C: only 5% remaining.
+2026-08-25 10:45:10 [WARNING] Service 'PrintSpooler' became unresponsive and restarted.
+2026-08-25 11:30:00 [ERROR] Failed login attempt for user 'root' from IP 192.168.1.50.
